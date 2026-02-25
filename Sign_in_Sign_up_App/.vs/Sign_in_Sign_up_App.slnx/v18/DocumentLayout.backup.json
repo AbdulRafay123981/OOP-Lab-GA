@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ARCorner\\University\\GA-25\\Semester 2\\Object_Oriented_Programming\\Lab\\Week 2\\Sign_in_Sign_up_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5FC0EDD-7BE3-4DC6-99D8-4E67B0729AFA}|Sign_in_Sign_up_App\\Sign_in_Sign_up_App.csproj|d:\\arcorner\\university\\ga-25\\semester 2\\object_oriented_programming\\lab\\week 2\\sign_in_sign_up_app\\sign_in_sign_up_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5FC0EDD-7BE3-4DC6-99D8-4E67B0729AFA}|Sign_in_Sign_up_App\\Sign_in_Sign_up_App.csproj|solutionrelative:sign_in_sign_up_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ARCorner\\University\\GA-25\\Semester 2\\Object_Oriented_Programming\\Lab\\Week 2\\Sign_in_Sign_up_App\\Sign_in_Sign_up_App\\Program.cs",
+              "RelativeDocumentMoniker": "Sign_in_Sign_up_App\\Program.cs",
+              "ToolTip": "D:\\ARCorner\\University\\GA-25\\Semester 2\\Object_Oriented_Programming\\Lab\\Week 2\\Sign_in_Sign_up_App\\Sign_in_Sign_up_App\\Program.cs",
+              "RelativeToolTip": "Sign_in_Sign_up_App\\Program.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAswHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T16:32:13.94Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
